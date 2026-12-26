@@ -1,0 +1,39 @@
+# Solo se suben los diseños propios. Todo lo demás de ~/3D queda afuera:
+# modelos descargados (Hornet, soporte de auriculares, trofeo de pádel, sueltos de la raíz).
+/*
+!/.gitignore
+!/README.md
+!/caja parlante/
+!/dijes/
+!/funda_iphone16_auto/
+!/gradilla_tubos/
+!/nutrinatvet/
+!/plato_maceta/
+!/portalapicero/
+!/portatubos_animales/
+!/posabotella_escritorio/
+
+# Dentro de esas carpetas: nada generado, pesado o personal
+.venv/
+__pycache__/
+*.pyc
+gcode/
+orca_*/
+*.gcode
+*.npy
+*.log
+*_log.txt
+log.txt
+result.json
+*.sqlite
+*.zip
+*.ttf
+*.otf
+*.pbm
+# fotos sacadas con el celular (pueden traer ubicación)
+*.jpg
+*.jpeg
+*.JPG
+*.JPEG
+*.heic
+*.HEIC

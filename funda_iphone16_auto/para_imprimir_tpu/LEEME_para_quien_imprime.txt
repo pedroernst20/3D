@@ -1,0 +1,28 @@
+FUNDA PARA IPHONE 16 EN TPU 95A
+Archivo: funda_iphone16_TPU95A.stl (en milímetros, escala 100 %). Está también en STEP.
+Cantidad: 1
+
+Material:   TPU 95A, bien seco (no más blando que 95A)
+Boquilla:   0,4 mm
+Capa:       0,2 mm
+Paredes:    4
+Relleno:    100 %
+Soportes:   NO
+Posición:   la espalda plana contra la cama, como viene en el archivo
+Peso:       unos 46 g
+Velocidad y temperatura: las habituales de tu TPU. Mejor lento y con poca retracción, para que no deje hilos.
+No la estires al despegarla: dejá enfriar la cama.
+
+MEDIDAS PARA CONTROLAR CON CALIBRE
+- Afuera: 77,5 x 153,5 x 13,7 mm
+- Hueco del teléfono, por dentro y debajo del labio: 71,9 x 147,9 mm (tolerancia +0,3 / -0,1)
+- Espalda, en una zona sin celdas: 4,4 mm
+- Ventana del centro: 54,2 x 49,2 mm (que entre una pieza de 54 x 49 mm)
+- Rebaje alrededor de la ventana: 70,3 x 61,8 mm y 2,2 mm de profundidad
+
+QUE QUEDE LIMPIO
+- La ventana y su rebaje: ahí va encajada otra pieza rígida.
+- El labio que va sobre la pantalla, sin hilos ni gotas.
+- La goma fina de los botones (0,9 mm): sin agujeros.
+
+Es un diseño nuevo, todavía sin probar impreso. Si algo no cierra, avisá antes de imprimir.

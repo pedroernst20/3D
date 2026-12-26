@@ -1,0 +1,26 @@
+[
+ {
+  "forma": "circulo",
+  "nombre": "Luna",
+  "fuente": "sniglet",
+  "telefono": "351 123-4567",
+  "fuente_tel": "numeros",
+  "archivo": "tel_numeros"
+ },
+ {
+  "forma": "circulo",
+  "nombre": "Luna",
+  "fuente": "sniglet",
+  "telefono": "351 123-4567",
+  "fuente_tel": "nimbus",
+  "archivo": "tel_nimbus"
+ },
+ {
+  "forma": "circulo",
+  "nombre": "Luna",
+  "fuente": "sniglet",
+  "telefono": "351 123-4567",
+  "fuente_tel": "angosta",
+  "archivo": "tel_angosta"
+ }
+]

@@ -1,0 +1,19 @@
+TRABA RÍGIDA PARA LA FUNDA (pieza aparte, NO va en TPU)
+Archivo: traba_ala_PETG.stl (en milímetros, escala 100 %)
+Cantidad: 1
+
+Material:   PETG
+Boquilla:   0,4 mm
+Capa:       0,2 mm
+Paredes:    4
+Relleno:    100 %
+Soportes:   SÍ, solo por afuera y debajo del ala. Nada en el agujero central ni en los brazos finos.
+Posición:   como viene en el archivo
+Peso:       unos 12,5 g (sin contar soportes)
+
+MEDIDAS PARA CONTROLAR CON CALIBRE
+- Afuera: 70 x 61,5 mm, alto total 4,2 mm
+
+QUE QUEDE LIMPIO
+- La cara de abajo del ala, donde estuvieron los soportes.
+- Los dos brazos finos del clic: tienen que poder doblarse un poco.

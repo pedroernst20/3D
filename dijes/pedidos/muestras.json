@@ -1,0 +1,45 @@
+[
+ {
+  "forma": "circulo",
+  "nombre": "Luna",
+  "fuente": "sniglet",
+  "telefono": "351 123-4567"
+ },
+ {
+  "forma": "hueso",
+  "nombre": "ROCKY",
+  "fuente": "luckiest",
+  "telefono": "351 123-4567"
+ },
+ {
+  "forma": "corazon",
+  "nombre": "Lola",
+  "fuente": "pacifico",
+  "telefono": "351 123-4567"
+ },
+ {
+  "forma": "gato",
+  "nombre": "Milo",
+  "fuente": "chewy",
+  "telefono": "351 123-4567"
+ },
+ {
+  "forma": "huella",
+  "nombre": "Toby",
+  "fuente": "titan",
+  "telefono": "351 123-4567"
+ },
+ {
+  "forma": "placa",
+  "nombre": "COCO",
+  "fuente": "lobster",
+  "telefono": "351 123-4567"
+ },
+ {
+  "forma": "gato",
+  "nombre": "Salem",
+  "fuente": "chewy",
+  "telefono": "351 123-4567",
+  "invertido": true
+ }
+]
