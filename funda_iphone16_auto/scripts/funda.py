@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Funda iPhone 16 (PLA, a presión) + cabezal magnético para auto con rótula estándar de 17 mm.
-Uso: ../portatubos_animales/.venv/bin/python scripts/funda.py
+Uso: ../nutrinatvet/portatubos_animales/.venv/bin/python scripts/funda.py
 Cotas del teléfono: plano oficial de Apple "iPhone 16 Dimensional Drawings" (mm).
 Ejes: X = ancho visto de FRENTE, Y = alto (0 abajo), Z hacia la pantalla; Z=0 es el vidrio trasero."""
 import os

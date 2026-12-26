@@ -14,7 +14,7 @@ Total 3,0 mm, unos 30-44 mm de largo y 2-3 g cada uno. Agujero de 3,6 mm para la
    - `invertido: true` = cuerpo negro y relieve blanco (mismo STL, termina en `_negro`):
      se imprime **aparte**, arrancando con negro y cambiando a blanco en z = 2,4
 2. `scripts/generar.sh pedidos/<cliente>.json` -> `stl/<cliente>/*.stl` (un proceso por dije, ~5 s)
-3. `python3 scripts/vista.py /home/pedro/3D/dijes/stl/<cliente>` -> `preview/<cliente>/hoja.png` y controles
+3. `python3 scripts/vista.py /home/pedro/3D/nutrinatvet/dijes/stl/<cliente>` -> `preview/<cliente>/hoja.png` y controles
    (ancho de trazos, islitas del grabado). Si avisa "nombre fuera del área" o "teléfono chico", revisar.
 
 ## Fuentes

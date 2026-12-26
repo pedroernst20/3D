@@ -10,7 +10,7 @@ import json, math, os
 import FreeCAD as App
 import Part, MeshPart
 V = App.Vector
-ROOT = "/home/pedro/3D/portalapicero"
+ROOT = "/home/pedro/3D/nutrinatvet/portalapicero"
 
 H, WALL, BASE = 85.0, 0.8, 1.2
 R, DF, R_FRONT = 35.0, 35.0, 8.0   # atrás medio círculo R; el frente plano está a DF del centro (apoyo 70 x 70)

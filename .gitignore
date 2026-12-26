@@ -4,13 +4,9 @@
 !/.gitignore
 !/README.md
 !/caja parlante/
-!/dijes/
 !/funda_iphone16_auto/
-!/gradilla_tubos/
 !/nutrinatvet/
 !/plato_maceta/
-!/portalapicero/
-!/portatubos_animales/
 !/posabotella_escritorio/
 
 # Dentro de esas carpetas: nada generado, pesado o personal

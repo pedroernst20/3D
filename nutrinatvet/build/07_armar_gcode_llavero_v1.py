@@ -14,7 +14,7 @@ Z_BLANCO, Z_NEGRO, T_NEGRO, FACTOR = 3.0, 3.2, 210, 0.5
 PX0, PX1, PY = 60.0, 140.0, 20.0          # línea de purga: X de 60 a 140, Y = 20 y 21,2 (cama 220 x 220)
 src, dst, stl = sys.argv[1:4]
 tmp = os.path.join(tempfile.mkdtemp(), 'p.gcode')
-subprocess.run([sys.executable, '/home/pedro/3D/portalapicero/scripts/planchar_solo_hasta.py', src, str(Z_BLANCO), tmp], check=True)
+subprocess.run([sys.executable, '/home/pedro/3D/nutrinatvet/portalapicero/scripts/planchar_solo_hasta.py', src, str(Z_BLANCO), tmp], check=True)
 L = open(tmp).read().split('\n')
 assert 'M600' not in L and any(l.startswith('M83') for l in L) and any(l.startswith('G90') for l in L)
 
@@ -58,7 +58,7 @@ xy = re.match(r'G1 X[-\d.]+ Y[-\d.]+', viaje[-1])[0]
 L[a:q] = [xy + ' F24000', L[a]]
 
 # miniatura: blanco hasta 3,0 y negro arriba, fondo claro
-sys.path.insert(0, '/home/pedro/3D/gradilla_tubos/scripts')
+sys.path.insert(0, '/home/pedro/3D/nutrinatvet/gradilla_tubos/scripts')
 from render import load_stl, render_bands
 png = tmp + '.png'; render_bands([(load_stl(stl), [(Z_BLANCO + .01, (255, 255, 255)), (1e9, (40, 42, 45))])], 'top', png, res=0.05)
 im = Image.open(png).convert('RGB'); bg = Image.new('RGB', (max(im.size) + 60,) * 2, (245, 245, 245))

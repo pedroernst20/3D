@@ -11,7 +11,7 @@ import json, math, os, sys, time
 import FreeCAD as App
 import Part, MeshPart
 
-ROOT = "/home/pedro/3D/dijes"
+ROOT = "/home/pedro/3D/nutrinatvet/dijes"
 FUENTES = ROOT + "/fuentes"
 FONT_FILES = {
     "sniglet": FUENTES + "/Sniglet-ExtraBold.ttf",

@@ -69,7 +69,7 @@ Importar el cuerpo y el relieve **juntos como un solo objeto con varias partes**
 
 
 ## Portalápices
-Ahora tiene su propia carpeta: `/home/pedro/3D/portalapicero/`.
+Ahora tiene su propia carpeta: `/home/pedro/3D/nutrinatvet/portalapicero/`.
 
 ## Camas v4 (las que hay que usar) — `gcode/cama_4_llaveros_v4_KE.gcode` y `gcode/cama_14_llaveros_v4_KE.gcode` (2026-12-21)
 Foto del usuario: en los números feos falla el **primer 6** (632): se pierde la columnita del hueco y el 6 queda como una mancha.

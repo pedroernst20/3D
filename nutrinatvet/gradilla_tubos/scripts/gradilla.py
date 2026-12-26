@@ -11,7 +11,7 @@ import os, math
 import FreeCAD as App
 import Part, MeshPart
 V = App.Vector
-ROOT = "/home/pedro/3D/gradilla_tubos"
+ROOT = "/home/pedro/3D/nutrinatvet/gradilla_tubos"
 
 PRESETS = {   # tubo: Ø nominal | d: agujero | pitch: entre centros | H: alto total
     "13mm": dict(tubo=13, d=14.5, pitch=22.0, H=42.0),

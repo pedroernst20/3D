@@ -95,7 +95,7 @@ def uno(path):
 def hoja(res, dst, escala=12):
     """Hoja con frente y dorso de cada dije a escala (escala px por mm)."""
     try:
-        font = ImageFont.truetype("/home/pedro/3D/dijes/fuentes/Sniglet-ExtraBold.ttf", 26)
+        font = ImageFont.truetype("/home/pedro/3D/nutrinatvet/dijes/fuentes/Sniglet-ExtraBold.ttf", 26)
     except Exception:
         font = ImageFont.load_default()
     celdas = []
