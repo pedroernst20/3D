@@ -1,7 +1,7 @@
 #!/bin/bash
 # Lamina un STL con OrcaSlicer (flatpak) para la Ender-3 V3 KE y muestra gramos y tiempo.
 # Uso: scripts/laminar.sh nombre_salida archivo.stl [clave=valor ...]   (claves del perfil de proceso de Orca)
-ROOT="/home/pedro/3D/funda_iphone16_auto"; PERF=/home/pedro/3D/nutrinatvet/build/orca254
+ROOT="/home/pedro/3D/funda_iphone16_auto"; PERF=/home/pedro/3D/nutrinatvet/llaveros/build/orca254
 N="$1"; STL="$(realpath "$2")"; shift 2
 OUT="$ROOT/build/orca/$N"; mkdir -p "$OUT"
 python3 -I - "$PERF" "$OUT" "$@" <<'P' || exit 1

@@ -1,8 +1,8 @@
 import importlib.util
 from PIL import Image, ImageDraw, ImageFont
-spec=importlib.util.spec_from_file_location('r','/home/pedro/3D/nutrinatvet/scripts/03_render_preview.py'); r=importlib.util.module_from_spec(spec); spec.loader.exec_module(r)
+spec=importlib.util.spec_from_file_location('r','/home/pedro/3D/nutrinatvet/llaveros/scripts/03_render_preview.py'); r=importlib.util.module_from_spec(spec); spec.loader.exec_module(r)
 D=(31,42,68); W=(242,239,230); INF=1e9
-P='/home/pedro/3D/nutrinatvet/'
+P='/home/pedro/3D/nutrinatvet/llaveros/'
 cuerpoC=r.load_stl(P+'stl/1_pieza_con_tapa/cuerpo.stl'); tapa_ens=r.load_stl(P+'build/preview_tapa_ensamblada.stl')
 tapa=r.load_stl(P+'stl/1_pieza_con_tapa/tapa_numero.stl'); uno=r.load_stl(P+'stl/1_pieza/llavero_1pieza.stl')
 r.render_bands([(cuerpoC,[(0.8,D),(3.0,W),(INF,D)])],'top',P+'previews/tapa_lado_logo.png')

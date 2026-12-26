@@ -22,13 +22,13 @@ Maceta cónica de base Ø85,5 mm, boca Ø115,5 mm y alto 96,2 mm.
 
 Los ajustes se tocan sobre el perfil de fábrica de la KE (Orca 2.5.4):
 
-- **Proceso:** `nutrinatvet/build/orca254/proc_plato.json`
+- **Proceso:** `nutrinatvet/llaveros/build/orca254/proc_plato.json`
   - Capa de 0,2 mm; primera capa a 30 mm/s.
   - Fondo de 6 capas sólidas.
   - 4 paredes, relleno al 100 %.
   - Paredes a 80 y 120 mm/s, relleno sólido a 150 mm/s.
   - Solape relleno-pared del 30 %.
-- **Filamento:** `nutrinatvet/build/orca254/fil_estanco.json`
+- **Filamento:** `nutrinatvet/llaveros/build/orca254/fil_estanco.json`
   - Pico a 225 °C, flujo 1,02.
 - **Máquina:** `machine_llavero.json`, con retracción 0,8 mm a 40 mm/s.
 

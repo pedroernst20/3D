@@ -21,7 +21,7 @@ FONT_FILES = {
     "lobster": FUENTES + "/Lobster-Regular.ttf",
     "titan": FUENTES + "/TitanOne-Regular.ttf",
     "gothic": "/usr/share/fonts/gsfonts/URWGothic-Demi.otf",
-    "numeros": "/home/pedro/3D/nutrinatvet/build/LiberationSans-Bold.ttf",   # la del teléfono de los llaveros
+    "numeros": "/home/pedro/3D/nutrinatvet/llaveros/build/LiberationSans-Bold.ttf",   # la del teléfono de los llaveros
     "nimbus": "/usr/share/fonts/gsfonts/NimbusSans-Bold.otf",
     "angosta": "/usr/share/fonts/gsfonts/NimbusSansNarrow-Bold.otf",
 }

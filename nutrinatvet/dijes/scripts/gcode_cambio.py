@@ -1,5 +1,5 @@
 """Termina el gcode que sale de Orca: cambio de color con purga afuera de las piezas, planchado y miniatura.
-Copia de nutrinatvet/scripts/07_armar_gcode_llavero.py con la altura del cambio y los colores como parámetros.
+Copia de nutrinatvet/llaveros/scripts/07_armar_gcode_llavero.py con la altura del cambio y los colores como parámetros.
 Uso: python3 gcode_cambio.py plate_1.gcode salida.gcode modelo.stl Z_CUERPO [invertido]
   Z_CUERPO: alto del cuerpo (el cambio va en la capa siguiente, Z_CUERPO + 0,2). Dijes: 2.4
   invertido: el cuerpo es negro y el relieve blanco (sólo cambia la temperatura del segundo color y la miniatura)

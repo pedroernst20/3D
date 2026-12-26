@@ -9,7 +9,7 @@ import json, math, os, sys, time
 import FreeCAD as App
 import Part, Mesh, MeshPart
 
-ROOT = "/home/pedro/3D/nutrinatvet"
+ROOT = "/home/pedro/3D/nutrinatvet/llaveros"
 BUILD = ROOT + "/build"
 OUT = ROOT + "/stl"
 FONT = BUILD + "/LiberationSans-Bold.ttf"

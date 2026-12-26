@@ -39,7 +39,7 @@ Está pensado para gastar el mínimo de filamento: pared de 0,8 mm (2 líneas co
 ## Modificar
 Medidas, espesores y tamaño del logo están al principio de `scripts/portalapicero.py`.
 Para regenerar todo (1 color y 2 colores): `freecad.cmd scripts/portalapicero.py`.
-El logo vectorizado está en `build/logo_rings.json`; es una copia del de `/home/pedro/3D/nutrinatvet/`.
+El logo vectorizado está en `build/logo_rings.json`; es una copia del de `/home/pedro/3D/nutrinatvet/llaveros/`.
 
 ## Medalla gris + blanco (gcode listo) — `gcode/medalla_gris_blanco_KE.gcode`
 
@@ -60,6 +60,6 @@ El vaso ya está impreso en blanco.
     - Se saca con `scripts/planchar_solo_hasta.py`.
   - **Temperaturas:** gris a 215 °C (primera capa a 220); el blanco pasa a **210 °C** al hacer el cambio.
   - **Velocidades:** paredes a 50/80 mm/s; viajes a 500 mm/s (menos tiempo para gotear); "evitar cruzar paredes" activado.
-- **Perfiles:** `nutrinatvet/build/orca254/proc_medalla.json` + `fil_medalla.json` + `machine_llavero.json`.
+- **Perfiles:** `nutrinatvet/llaveros/build/orca254/proc_medalla.json` + `fil_medalla.json` + `machine_llavero.json`.
 - **Cómo se armó:** Orca → `planchar_solo_hasta.py plate_1.gcode 1.2` → `insertar_cambio.py ... 1.4 ... 210` → miniatura.
 - **Pegado:** si quedan pelitos, pistola de calor rápido. Se pega dentro del aro guía del vaso con gotita o cemento de contacto.

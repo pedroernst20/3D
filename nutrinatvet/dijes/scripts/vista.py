@@ -14,7 +14,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 from scipy import ndimage
 
-spec = importlib.util.spec_from_file_location("render", "/home/pedro/3D/nutrinatvet/scripts/03_render_preview.py")
+spec = importlib.util.spec_from_file_location("render", "/home/pedro/3D/nutrinatvet/llaveros/scripts/03_render_preview.py")
 R = importlib.util.module_from_spec(spec); spec.loader.exec_module(R)
 
 T = 2.4

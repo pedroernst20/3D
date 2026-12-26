@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Costo y precio de los portatubos (mismo criterio y precios que nutrinatvet/scripts/05_costos.py y las gradillas).
+"""Costo y precio de los portatubos (mismo criterio y precios que nutrinatvet/llaveros/scripts/05_costos.py y las gradillas).
 Precios de referencia dic-2026: verificar."""
 PLA_KG, KWH, IMPRESORA, VIDA_H, FALLAS = 20_000, 250, 512_000, 3_000, 0.05
 POT_KW, PREP_MIN = 0.125, 6

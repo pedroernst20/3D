@@ -8,7 +8,8 @@ con las medidas, cómo imprimirlo y los scripts de Python que generan los STL.
 |---|---|
 | [caja parlante](caja%20parlante) | Soporte para parlante (script de FreeCAD, STEP y STL) |
 | [funda_iphone16_auto](funda_iphone16_auto) | Funda de iPhone 16 con soporte para el auto (rótula de 17 mm) |
-| [nutrinatvet](nutrinatvet) | Trabajos para la veterinaria. En la carpeta misma: llaveros con logo y teléfono, con cambio de color |
+| [nutrinatvet](nutrinatvet) | Trabajos para la veterinaria |
+| ↳ [llaveros](nutrinatvet/llaveros) | Llaveros con logo y teléfono, con cambio de color. Su `build/` tiene los perfiles de Orca que usan los demás proyectos |
 | ↳ [dijes](nutrinatvet/dijes) | Generador de dijes personalizados para mascotas: forma, nombre y teléfono |
 | ↳ [gradilla_tubos](nutrinatvet/gradilla_tubos) | Gradillas para 12 tubos de 13, 16 y 18 mm |
 | ↳ [portalapicero](nutrinatvet/portalapicero) | Portalápices con medalla del logo, en dos colores |

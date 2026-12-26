@@ -1,5 +1,5 @@
 import sys, numpy as np, importlib.util
-spec=importlib.util.spec_from_file_location('r','/home/pedro/3D/nutrinatvet/scripts/03_render_preview.py'); r=importlib.util.module_from_spec(spec); spec.loader.exec_module(r)
+spec=importlib.util.spec_from_file_location('r','/home/pedro/3D/nutrinatvet/llaveros/scripts/03_render_preview.py'); r=importlib.util.module_from_spec(spec); spec.loader.exec_module(r)
 for p in sys.argv[1:]:
     t=r.load_stl(p); v=t.reshape(-1,3)
     _,idx=np.unique(np.round(v,5),axis=0,return_inverse=True); f=idx.reshape(-1,3)
